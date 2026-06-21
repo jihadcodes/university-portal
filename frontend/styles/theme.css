@@ -1,0 +1,55 @@
+@theme {
+  /* =========================================
+     BRAND
+  ========================================= */
+
+  --color-brand: #6b1a1a;
+  --color-brand-dark: #4a1010;
+  --color-brand-light: #a02d2d;
+
+  /* =========================================
+     FONT FAMILY
+  ========================================= */
+
+  --font-heading: var(--font-geist);
+  --font-body: var(--font-inter);
+}
+
+/* =========================================
+   LIGHT MODE
+========================================= */
+
+:root {
+  /* Background */
+  --bg-primary: #ffffff;
+  --bg-secondary: #fdf5f5;
+  --bg-tertiary: #f9f0f0;
+
+  /* Text */
+  --text-primary: #1a0a0a;
+  --text-secondary: #4a3030;
+  --text-muted: #7a5555;
+  --text-inverted: #6b1a1a;
+
+  /* Border */
+  --border-color: #ead5d5;
+}
+
+/* =========================================
+   DARK MODE
+========================================= */
+
+.dark {
+  /* Background */
+  --bg-primary: #0a0505;
+  --bg-secondary: #120808;
+  --bg-tertiary: #1a0e0e;
+
+  /* Text */
+  --text-primary: #f8f0f0;
+  --text-secondary: #d5b8b8;
+  --text-muted: #a08080;
+
+  /* Border */
+  --border-color: rgba(255, 255, 255, 0.08);
+}

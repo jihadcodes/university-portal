@@ -1,5 +1,5 @@
 import { Geist, Inter } from "next/font/google"
-import "./globals.css"
+import "@/styles/globals.css"
 import { Toaster } from "sonner"
 import NextTopLoader from "nextjs-toploader"
 
